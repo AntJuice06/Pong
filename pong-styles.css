@@ -22,13 +22,13 @@ body {
 }
 
 #left-paddle {
-  background-color: yellow;
+  background-color: orange;
   left: 10px;
   height: 25px;
 }
 
 #right-paddle {
-  background-color: black;
+  background-color: brown;
   right: 10px;
  
   
