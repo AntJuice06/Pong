@@ -47,7 +47,6 @@ export var wallSound = new soundFile("silence.mp3"); //load sound
 soundArray.push(wallSound); //add sound to list of sounds
 
 export var paddleSound = new soundFile("Paddle.mp3");
-scoreSound.player.volume.value = -16;
 soundArray.push(paddleSound);
 
 export var scoreSound = new soundFile("Score.mp3");
