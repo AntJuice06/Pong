@@ -49,7 +49,7 @@ soundArray.push(wallSound); //add sound to list of sounds
 export var paddleSound = new soundFile("silence.mp3");
 soundArray.push(paddleSound);
 
-export var scoreSound = new soundFile("silence.mp3");
+export var scoreSound = new soundFile("Coin.mp3");
 soundArray.push(scoreSound);
 
 export var ambientSound = new soundFile("silence.mp3");
@@ -60,7 +60,7 @@ ambientSound.player.volume.value = -16; //turn down volume
 export var adventureMusic = new soundFile("SKmusic.mp3");
 soundArray.push(adventureMusic);
 adventureMusic.player.loop = true;
-adventureMusic.player.volume.value = -16;
+adventureMusic.player.volume.value = -13;
 
 export var villageMusic = new soundFile("silence.mp3");
 soundArray.push(villageMusic);
