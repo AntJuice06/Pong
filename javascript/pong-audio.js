@@ -50,6 +50,7 @@ export var paddleSound = new soundFile("silence.mp3");
 soundArray.push(paddleSound);
 
 export var scoreSound = new soundFile("Coin.mp3");
+scoreSound.player.volume.value = 2;
 soundArray.push(scoreSound);
 
 export var ambientSound = new soundFile("silence.mp3");
